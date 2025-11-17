@@ -1,16 +1,14 @@
 {
-    "name": "flask-playwright-api",
-    "version": "1.0.0",
-    "description": "Flask API deployed on Vercel using Playwright for web scraping.",
+    "name": "copart-image-scraper",
+    "version": "2.0.0",
+    "description": "Copart image scraper API using Flask and Playwright.",
     "scripts": {
-        "vercel-build": "playwright install"
+        "vercel-build": "playwright install chromium"
     },
     "dependencies": {
-        "flask": "^0.2.10",
-        "flask-cors": "^0.0.1",
-        "playwright": "^1.37.0"
+        "playwright": "^1.40.0"
     },
     "engines": {
-        "node": ">=16.0.0"
+        "node": ">=18.0.0"
     }
 }
